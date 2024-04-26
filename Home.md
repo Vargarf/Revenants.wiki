@@ -1,4 +1,5 @@
 [[Mecánicas básicas]]  
 [[Jugando el juego]]  
 [[Herramientas de destrucción]]  
+[[Arquetipos y Trasfondos]]  
 [[Personajes no jugadores]]
